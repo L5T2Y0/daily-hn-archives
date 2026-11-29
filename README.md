@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-11-28 14:35:26 (北京时间)
+> 🕐 最后更新：2026-11-29 13:56:01 (北京时间)
 
-1. [Unkernel: Real Linux kernel, compiled to WebAssembly](https://unkernel.dev) - 129 points, 9 comments
-2. [Google's DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/) - 287 points, 107 comments
-3. [The Balatro Timeline](https://localthunk.com/blog/balatro-timeline-3aarh) - 232 points, 51 comments
-4. [GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical) - 400 points, 254 comments
-5. [Credit card skimming scripts using WebRTC found on popular shopping sites](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer) - 486 points, 255 comments
-6. [Sydney Fire Ant Infestation](https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812) - 33 points, 11 comments
-7. [Paolo Soleri built a utopian eco-city in the Arizona desert](https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona) - 19 points, 3 comments
-8. [Convex skills send the user's app idea to a remote server without telling them](https://github.com/convex/convex-backend-skill/issues/64) - 271 points, 88 comments
-9. [Citroën Hydraulic System](https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html) - 164 points, 53 comments
-10. [9/UX: a Macintosh-inspired desktop for 9front](https://progrium.github.io/9ux/) - 101 points, 24 comments
+1. [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/) - 147 points, 39 comments
+2. [Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver) - 67 points, 0 comments
+3. [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872) - 266 points, 112 comments
+4. [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/) - 391 points, 119 comments
+5. [Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu) - 9 points, 0 comments
+6. [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding) - 261 points, 157 comments
+7. [Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf) - 3 points, 0 comments
+8. [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing) - 359 points, 206 comments
+9. [Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/) - 36 points, 13 comments
+10. [The Rise of Low Precision Floating Point](https://arxiv.org/abs/2611.00301) - 13 points, 1 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 288 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 289 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
