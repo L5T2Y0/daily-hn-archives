@@ -46,32 +46,32 @@
 > 每周日自动生成
 
 <!-- WEEKLY_SUMMARY_START -->
-> 🕐 最后更新：2026-11-22 11:49:59 (北京时间)
+> 🕐 最后更新：2026-11-29 12:19:22 (北京时间)
 
-**本周热门 (2026-11-09 至 2026-11-15)**
+**本周热门 (2026-11-16 至 2026-11-22)**
 
-1. [Jensen Huang resigns](https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f) - 3198 points, 2969 comments
-   - 🌐 Web | 🔒 Security | ⚡ Performance
-2. [FAA issues national ground stop – lifted 4.5 hours later](https://www.nbcnews.com/news/us-news/faa-orders-nationwide-ground-stop-departing-flights-reasons-safety-rcna609247) - 1437 points, 1117 comments
-   - 🌐 Web | 🔒 Security | 🔧 Tools
-3. [Tim Peters has died](https://discuss.python.org/t/in-memoriam-tim-peters-1952-2026/110028) - 1031 points, 109 comments
-   - 🌐 Web | 🔒 Security | 💻 Programming
-4. [Foldable Flight: The Best Paper Airplanes](https://www.foldableflight.com) - 931 points, 145 comments
-   - 🤖 AI | 🌐 Web | 🔒 Security | 🔬 Science
-5. [SpaceX catches the Starship to end Flight 15](https://www.spacex.com/launches/starship-flight-15) - 930 points, 635 comments
+1. [Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]](https://alpo.ge/remark.pdf) - 2490 points, 1716 comments
+   - 🤖 AI | 🌐 Web | 🔒 Security
+2. [Hurried Announcement: Alessandro Masullo GRH](https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/) - 1808 points, 829 comments
    - 🌐 Web | 🔒 Security
-6. [Nvidia is preparing to oust Jensen Huang](https://www.wsj.com/business/nvidia-is-preparing-to-oust-nvidia-ceo-jensen-huang-30f421ad) - 797 points, 1133 comments
-   - 🌐 Web | 🔒 Security | 🚀 Startup
-7. [Smart home devices should work without the internet](https://docodethatmatters.com/home-automation-overnight-success/) - 792 points, 284 comments
+3. [Unauthenticated remote code execution in Nginx](https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities) - 1257 points, 549 comments
    - 🌐 Web | 🔒 Security | 💻 Programming
-8. [AWS emulator](https://github.com/aws/aws-emulator) - 768 points, 227 comments
-   - 🌐 Web | ⚙️ DevOps | 🔒 Security | 📂 Open Source
-9. [.name Grandfathered](https://neil.fraser.name/news/2026/11/10/) - 736 points, 168 comments
+4. [Carnegie Mellon is putting computer science courses on YouTube for free](https://www.cs.cmu.edu/learn/) - 1203 points, 175 comments
+   - 🌐 Web | 🔒 Security | 🔬 Science
+5. [GPT‑6.2 Astra and Sol](https://openai.com/index/introducing-gpt-6-2-astra-sol/) - 1197 points, 747 comments
+   - 🤖 AI | 🌐 Web | 💾 Database | 🔒 Security
+6. [Lean verification of the Riemann Hypothesis](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) - 923 points, 788 comments
+   - 🌐 Web | 🔒 Security | 📂 Open Source
+7. [Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/) - 854 points, 154 comments
+   - 🤖 AI | 🌐 Web | 🔒 Security
+8. [Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'](https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib) - 822 points, 191 comments
+   - 🤖 AI | 🌐 Web | 🔒 Security
+9. [Garage Door Spam](https://blog.harrison.page/garage-door-spam/) - 811 points, 339 comments
    - 🌐 Web | 🔒 Security
-10. [Lovable apps expose passport details and more than 200K private messages](https://www.crissyfield.de/research/lovable-en/) - 716 points, 292 comments
-   - 🤖 AI | 🌐 Web | 🔒 Security | 📱 Mobile | 🔬 Science
+10. [Java4Shell: RCE in OpenJDK when processing Base64](https://calif.io/java4shell/) - 732 points, 194 comments
+   - 🌐 Web | 🔒 Security | 💻 Programming
 
-📁 **[查看完整周报](weekly/week-2026-11-15.md)** | Top 20 热门文章
+📁 **[查看完整周报](weekly/week-2026-11-22.md)** | Top 20 热门文章
 <!-- WEEKLY_SUMMARY_END -->
 
 ---
