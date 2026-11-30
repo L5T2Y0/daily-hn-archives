@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-11-29 13:56:01 (北京时间)
+> 🕐 最后更新：2026-11-30 14:34:59 (北京时间)
 
-1. [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/) - 147 points, 39 comments
-2. [Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver) - 67 points, 0 comments
-3. [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872) - 266 points, 112 comments
-4. [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/) - 391 points, 119 comments
-5. [Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu) - 9 points, 0 comments
-6. [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding) - 261 points, 157 comments
-7. [Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf) - 3 points, 0 comments
-8. [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing) - 359 points, 206 comments
-9. [Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/) - 36 points, 13 comments
-10. [The Rise of Low Precision Floating Point](https://arxiv.org/abs/2611.00301) - 13 points, 1 comments
+1. [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/) - 100 points, 39 comments
+2. [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) - 275 points, 117 comments
+3. [Post-quantum encryption adoption](https://radar.cloudflare.com/post-quantum) - 199 points, 87 comments
+4. [The state of Rust allocators in 2026: stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/) - 11 points, 0 comments
+5. [Ozempic indirectly boosts fertility, causing surprise pregnancies](https://health.clevelandclinic.org/ozempic-babies) - 113 points, 68 comments
+6. [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/) - 367 points, 88 comments
+7. [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory/) - 115 points, 47 comments
+8. [Historic Great Lakes Bulker Departs for Boneyard](https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard) - 13 points, 1 comments
+9. [Cyanobacterium can adapt to simulated Martian conditions](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/) - 75 points, 22 comments
+10. [Lessons from Charlie Munger's Harvard School Commencement Speech](https://www.umr.io/blog/charlie-munger-harvard-speech) - 52 points, 10 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 289 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 290 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
