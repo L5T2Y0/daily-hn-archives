@@ -81,32 +81,32 @@
 > 每月1号自动生成
 
 <!-- MONTHLY_SUMMARY_START -->
-> 🕐 最后更新：2026-11-01 12:08:17 (北京时间)
+> 🕐 最后更新：2026-12-01 22:04:08 (北京时间)
 
-**2026年10月精选**
+**2026年11月精选**
 
-1. [Mistral Large 4](https://mistral.ai/news/mistral-large-4/\) - 1647 points, 982 comments
+1. [Jensen Huang resigns](https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f) - 3198 points, 2969 comments
+   - 🌐 Web | 🔒 Security | ⚡ Performance
+2. [Nvidia Reinstates Jensen Huang as CEO](https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html) - 2519 points, 3438 comments
    - 🤖 AI | 🌐 Web | 🔒 Security
-2. [Local Wikipedia: Wikipedia, but only for things a half hour walk from you](https://edjefferson.com/localwiki/) - 1286 points, 226 comments
+3. [Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]](https://alpo.ge/remark.pdf) - 2490 points, 1716 comments
+   - 🤖 AI | 🌐 Web | 🔒 Security
+4. [sshole](https://sshhole.com) - 2480 points, 610 comments
    - 🌐 Web | 🔒 Security
-3. [We're releasing the weights of Mistral Large 4](https://mistral.ai/news/mistral-large-4-oss/) - 1274 points, 357 comments
-   - 🤖 AI | 🌐 Web | 🔒 Security | 📂 Open Source
-4. [Tesla Roadster](https://www.tesla.com/roadster) - 1247 points, 2239 comments
+5. [HackerTube: YouTube built from videos recommended by HN](https://karpathy.bearblog.dev/hacker-tube/) - 2390 points, 548 comments
+   - 🌐 Web | 🔒 Security | 🔧 Tools
+6. [Astra can read and write weights to improve Qwen](https://rikiyat.github.io/blog/weight-space-programming/) - 2264 points, 725 comments
+   - 🌐 Web | 🔒 Security | 💻 Programming | 📂 Open Source
+7. [Ladybird is now in alpha](https://ladybird.org/posts/alpha/) - 1859 points, 429 comments
    - 🌐 Web | 🔒 Security
-5. [Gemini 4 Argon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/) - 1125 points, 748 comments
-   - 🤖 AI | 🌐 Web | 🔒 Security | 💻 Programming | 🔬 Science
-6. [Cloudflare acquires Deno](https://deno.com/blog/cloudflare) - 1119 points, 574 comments
-   - 🌐 Web | ⚙️ DevOps | 🔒 Security
-7. [Gemini 4 Argon](https://deepmind.google/models/gemini/) - 1098 points, 804 comments
-   - 🤖 AI | 🌐 Web | 🔒 Security | 💻 Programming
-8. [Margaret Hamilton has died](https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007) - 1049 points, 117 comments
-   - 🌐 Web | 🔒 Security | 📂 Open Source
-9. [Quad9 (DNS Resolver) to Exit France](https://quad9.net/news/blog/au-revoir-france/) - 1041 points, 374 comments
+8. [Hurried Announcement: Alessandro Masullo GRH](https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/) - 1808 points, 829 comments
    - 🌐 Web | 🔒 Security
-10. [Why is this fingerprinting script creating bioweapons?](https://nullpt.rs/fingerprinting-bioweapons) - 960 points, 201 comments
-   - 🌐 Web | 🔒 Security
+9. [FAA issues national ground stop – lifted 4.5 hours later](https://www.nbcnews.com/news/us-news/faa-orders-nationwide-ground-stop-departing-flights-reasons-safety-rcna609247) - 1437 points, 1117 comments
+   - 🌐 Web | 🔒 Security | 🔧 Tools
+10. [1Password Security Incident](https://1password.com/blog/update-on-nov-2026-security-incident) - 1336 points, 563 comments
+   - 🌐 Web | 🔒 Security | 🔧 Tools
 
-📁 **[查看完整月报](monthly/month-2026-10.md)** | Top 50 热门文章
+📁 **[查看完整月报](monthly/month-2026-11.md)** | Top 50 热门文章
 <!-- MONTHLY_SUMMARY_END -->
 
 ---
