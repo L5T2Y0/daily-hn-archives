@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-11-30 14:34:59 (北京时间)
+> 🕐 最后更新：2026-12-01 22:38:22 (北京时间)
 
-1. [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/) - 100 points, 39 comments
-2. [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) - 275 points, 117 comments
-3. [Post-quantum encryption adoption](https://radar.cloudflare.com/post-quantum) - 199 points, 87 comments
-4. [The state of Rust allocators in 2026: stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/) - 11 points, 0 comments
-5. [Ozempic indirectly boosts fertility, causing surprise pregnancies](https://health.clevelandclinic.org/ozempic-babies) - 113 points, 68 comments
-6. [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/) - 367 points, 88 comments
-7. [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory/) - 115 points, 47 comments
-8. [Historic Great Lakes Bulker Departs for Boneyard](https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard) - 13 points, 1 comments
-9. [Cyanobacterium can adapt to simulated Martian conditions](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/) - 75 points, 22 comments
-10. [Lessons from Charlie Munger's Harvard School Commencement Speech](https://www.umr.io/blog/charlie-munger-harvard-speech) - 52 points, 10 comments
+1. [Advent of Code 2026](https://adventofcode.com/2026) - 147 points, 62 comments
+2. [Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad](https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/) - 75 points, 29 comments
+3. [Bob's Company](https://lucumr.pocoo.org/2026/11/28/bob/) - 316 points, 162 comments
+4. [Show HN: A GUI for polishing the text your coding agent writes](https://draftmux.raine.dev/) - 90 points, 28 comments
+5. [Squashfs: Fix a lot of AI issues and AI style issues](https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html) - 151 points, 96 comments
+6. [Goals don't work. Rely on your values](https://adam.ci/train/goals-do-not-work/) - 106 points, 49 comments
+7. [Nuclear magnetic resonance on a single atom with a local probe](https://www.nature.com/articles/s41467-026-78801-5) - 16 points, 2 comments
+8. [Baggins End](https://www.bagginsend.net/) - 36 points, 10 comments
+9. [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) - 735 points, 379 comments
+10. [Best Buy Putting 4K UHD Discs Back on Store Shelves](https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/) - 544 points, 392 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 290 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 291 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
