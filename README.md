@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-01 22:38:22 (北京时间)
+> 🕐 最后更新：2026-12-03 04:23:36 (北京时间)
 
-1. [Advent of Code 2026](https://adventofcode.com/2026) - 147 points, 62 comments
-2. [Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad](https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/) - 75 points, 29 comments
-3. [Bob's Company](https://lucumr.pocoo.org/2026/11/28/bob/) - 316 points, 162 comments
-4. [Show HN: A GUI for polishing the text your coding agent writes](https://draftmux.raine.dev/) - 90 points, 28 comments
-5. [Squashfs: Fix a lot of AI issues and AI style issues](https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html) - 151 points, 96 comments
-6. [Goals don't work. Rely on your values](https://adam.ci/train/goals-do-not-work/) - 106 points, 49 comments
-7. [Nuclear magnetic resonance on a single atom with a local probe](https://www.nature.com/articles/s41467-026-78801-5) - 16 points, 2 comments
-8. [Baggins End](https://www.bagginsend.net/) - 36 points, 10 comments
-9. [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) - 735 points, 379 comments
-10. [Best Buy Putting 4K UHD Discs Back on Store Shelves](https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/) - 544 points, 392 comments
+1. [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) - 1065 points, 665 comments
+2. [Amber Eye: a Slay the Spire engine approaching top-level play](https://8e9f.github.io/amber_eye/) - 80 points, 30 comments
+3. [The end of freelance web development](https://marcarea.com/weblog/2026/11/04/ai-and-me) - 170 points, 140 comments
+4. [Truss: A programming language optimized for agent-written software](https://github.com/finiteloop/truss) - 44 points, 18 comments
+5. [Zig gets improved float parser/formatter](https://codeberg.org/ziglang/zig/pulls/37793) - 67 points, 7 comments
+6. [Subminute CI](https://engineering.moab.com/posts/subminute-ci/) - 93 points, 30 comments
+7. [Apple honors Warren Buffett on their homepage](https://www.apple.com) - 95 points, 34 comments
+8. [Nvidia Partners with SpaceX to Launch Datacenters into Space](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) - 138 points, 411 comments
+9. [Ask HN: Who is hiring? (December 2026)](https://news.ycombinator.com/item?id=50716606) - 106 points, 173 comments
+10. [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/) - 28 points, 6 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 291 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 292 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
