@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-03 04:23:36 (北京时间)
+> 🕐 最后更新：2026-12-04 07:59:35 (北京时间)
 
-1. [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) - 1065 points, 665 comments
-2. [Amber Eye: a Slay the Spire engine approaching top-level play](https://8e9f.github.io/amber_eye/) - 80 points, 30 comments
-3. [The end of freelance web development](https://marcarea.com/weblog/2026/11/04/ai-and-me) - 170 points, 140 comments
-4. [Truss: A programming language optimized for agent-written software](https://github.com/finiteloop/truss) - 44 points, 18 comments
-5. [Zig gets improved float parser/formatter](https://codeberg.org/ziglang/zig/pulls/37793) - 67 points, 7 comments
-6. [Subminute CI](https://engineering.moab.com/posts/subminute-ci/) - 93 points, 30 comments
-7. [Apple honors Warren Buffett on their homepage](https://www.apple.com) - 95 points, 34 comments
-8. [Nvidia Partners with SpaceX to Launch Datacenters into Space](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) - 138 points, 411 comments
-9. [Ask HN: Who is hiring? (December 2026)](https://news.ycombinator.com/item?id=50716606) - 106 points, 173 comments
-10. [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/) - 28 points, 6 comments
+1. [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement) - 750 points, 183 comments
+2. [macOS 27.3: New "Accessibility" Permission Warning Is Beyond Ridiculous](https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/) - 139 points, 77 comments
+3. [NixOS 26.11](https://nixos.org/blog/announcements/2026/nixos-2611/) - 316 points, 136 comments
+4. [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090) - 131 points, 28 comments
+5. [How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) - 468 points, 394 comments
+6. [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone) - 575 points, 218 comments
+7. [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange) - 252 points, 42 comments
+8. [Laravel for COBOL](https://github.com/pihedy/laravel-cobol) - 354 points, 115 comments
+9. [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/) - 727 points, 399 comments
+10. [How to hard-fork to save most funds in a quantum emergency (2024)](https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901) - 114 points, 34 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 292 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 293 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
