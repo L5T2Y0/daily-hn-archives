@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-04 07:59:35 (北京时间)
+> 🕐 最后更新：2026-12-04 21:23:36 (北京时间)
 
-1. [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement) - 750 points, 183 comments
-2. [macOS 27.3: New "Accessibility" Permission Warning Is Beyond Ridiculous](https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/) - 139 points, 77 comments
-3. [NixOS 26.11](https://nixos.org/blog/announcements/2026/nixos-2611/) - 316 points, 136 comments
-4. [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090) - 131 points, 28 comments
-5. [How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) - 468 points, 394 comments
-6. [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone) - 575 points, 218 comments
-7. [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange) - 252 points, 42 comments
-8. [Laravel for COBOL](https://github.com/pihedy/laravel-cobol) - 354 points, 115 comments
-9. [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/) - 727 points, 399 comments
-10. [How to hard-fork to save most funds in a quantum emergency (2024)](https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901) - 114 points, 34 comments
+1. [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) - 181 points, 33 comments
+2. [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/) - 109 points, 46 comments
+3. [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/) - 338 points, 185 comments
+4. [Avoiding embarrassment is getting expensive](https://tornikeo.com/avoiding-embarrassment/) - 179 points, 105 comments
+5. [How far behind are open-weight models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) - 711 points, 567 comments
+6. [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) - 682 points, 330 comments
+7. [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone) - 932 points, 321 comments
+8. [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/) - 234 points, 199 comments
+9. [Memtest86+ v9.10 adds NUMA support for multi-socket servers](https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10) - 112 points, 4 comments
+10. [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090) - 356 points, 86 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 293 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 294 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
