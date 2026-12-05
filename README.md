@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-04 21:23:36 (北京时间)
+> 🕐 最后更新：2026-12-05 14:21:10 (北京时间)
 
-1. [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) - 181 points, 33 comments
-2. [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/) - 109 points, 46 comments
-3. [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/) - 338 points, 185 comments
-4. [Avoiding embarrassment is getting expensive](https://tornikeo.com/avoiding-embarrassment/) - 179 points, 105 comments
-5. [How far behind are open-weight models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) - 711 points, 567 comments
-6. [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) - 682 points, 330 comments
-7. [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone) - 932 points, 321 comments
-8. [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/) - 234 points, 199 comments
-9. [Memtest86+ v9.10 adds NUMA support for multi-socket servers](https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10) - 112 points, 4 comments
-10. [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090) - 356 points, 86 comments
+1. [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) - 421 points, 173 comments
+2. [What broke when I enabled PQC for Git and SSH](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f) - 36 points, 5 comments
+3. [OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) - 150 points, 82 comments
+4. [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) - 847 points, 586 comments
+5. [BetterSPICE is a free, open-source SPICE circuit simulator](https://bspicesim.com/) - 21 points, 2 comments
+6. [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys) - 210 points, 82 comments
+7. [Tinybrowser: A browser running directly in the browser](https://tinybrowser.ericc.ch/) - 81 points, 39 comments
+8. [OpenAI's matrix multiplication paper solved a harder problem in computer science](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/) - 142 points, 19 comments
+9. [Into which trinitarian heresy hath ye fallen?](https://blesswrong.com) - 438 points, 330 comments
+10. [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv) - 473 points, 167 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 294 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 295 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
