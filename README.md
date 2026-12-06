@@ -46,32 +46,32 @@
 > 每周日自动生成
 
 <!-- WEEKLY_SUMMARY_START -->
-> 🕐 最后更新：2026-11-29 12:19:22 (北京时间)
+> 🕐 最后更新：2026-12-06 12:38:35 (北京时间)
 
-**本周热门 (2026-11-16 至 2026-11-22)**
+**本周热门 (2026-11-23 至 2026-11-29)**
 
-1. [Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]](https://alpo.ge/remark.pdf) - 2490 points, 1716 comments
+1. [Nvidia Reinstates Jensen Huang as CEO](https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html) - 2519 points, 3438 comments
    - 🤖 AI | 🌐 Web | 🔒 Security
-2. [Hurried Announcement: Alessandro Masullo GRH](https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/) - 1808 points, 829 comments
+2. [Ladybird is now in alpha](https://ladybird.org/posts/alpha/) - 1859 points, 429 comments
    - 🌐 Web | 🔒 Security
-3. [Unauthenticated remote code execution in Nginx](https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities) - 1257 points, 549 comments
-   - 🌐 Web | 🔒 Security | 💻 Programming
-4. [Carnegie Mellon is putting computer science courses on YouTube for free](https://www.cs.cmu.edu/learn/) - 1203 points, 175 comments
-   - 🌐 Web | 🔒 Security | 🔬 Science
-5. [GPT‑6.2 Astra and Sol](https://openai.com/index/introducing-gpt-6-2-astra-sol/) - 1197 points, 747 comments
-   - 🤖 AI | 🌐 Web | 💾 Database | 🔒 Security
-6. [Lean verification of the Riemann Hypothesis](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) - 923 points, 788 comments
+3. [1Password Security Incident](https://1password.com/blog/update-on-nov-2026-security-incident) - 1336 points, 563 comments
+   - 🌐 Web | 🔒 Security | 🔧 Tools
+4. [Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening](https://scottaaronson.blog/?p=10379) - 1308 points, 1147 comments
+   - 🌐 Web | 🔒 Security | 📱 Mobile
+5. [AI made self-hosting fun again](https://janlukas.blog/posts/ai-self-hosting) - 550 points, 283 comments
+   - 🤖 AI | 🌐 Web | 🔒 Security
+6. [Intel One Mono font (2023)](https://github.com/intel/intel-one-mono) - 502 points, 248 comments
    - 🌐 Web | 🔒 Security | 📂 Open Source
-7. [Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/) - 854 points, 154 comments
-   - 🤖 AI | 🌐 Web | 🔒 Security
-8. [Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'](https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib) - 822 points, 191 comments
-   - 🤖 AI | 🌐 Web | 🔒 Security
-9. [Garage Door Spam](https://blog.harrison.page/garage-door-spam/) - 811 points, 339 comments
+7. [Credit card skimming scripts using WebRTC found on popular shopping sites](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer) - 486 points, 255 comments
    - 🌐 Web | 🔒 Security
-10. [Java4Shell: RCE in OpenJDK when processing Base64](https://calif.io/java4shell/) - 732 points, 194 comments
-   - 🌐 Web | 🔒 Security | 💻 Programming
+8. [Matrix Multiplication is Θ(n^2.25) [pdf]](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf) - 481 points, 235 comments
+   - 🤖 AI | 🌐 Web | 🔒 Security | 📂 Open Source | 🔬 Science
+9. [The Birds of GTA 6: A Field Guide to Vice City and Leonida's Wildlife](https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife) - 433 points, 215 comments
+   - 🌐 Web | 🔒 Security | 🔧 Tools
+10. [Stalwart is now a drop-in replacement for Microsoft Exchange](https://stalw.art/blog/microsoft-exchange-replacement/) - 428 points, 221 comments
+   - 🌐 Web | 🔒 Security
 
-📁 **[查看完整周报](weekly/week-2026-11-22.md)** | Top 20 热门文章
+📁 **[查看完整周报](weekly/week-2026-11-29.md)** | Top 20 热门文章
 <!-- WEEKLY_SUMMARY_END -->
 
 ---
