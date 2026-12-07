@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-06 14:06:15 (北京时间)
+> 🕐 最后更新：2026-12-07 14:35:39 (北京时间)
 
-1. [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/) - 99 points, 22 comments
-2. [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) - 1032 points, 709 comments
-3. [Gaia unveils two-billion-star map of our galaxy and beyond](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond) - 72 points, 23 comments
-4. [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) - 222 points, 75 comments
-5. [Open Music Theory](https://viva.pressbooks.pub/openmusictheory/) - 91 points, 15 comments
-6. [I gave Claude a $100 drone and some instructions](https://oleksgorpynich.com/blog/claude-drone) - 126 points, 36 comments
-7. [Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) - 46 points, 2 comments
-8. [OpenBridge, a modern standard for industrial UIs](https://www.openbridge.no) - 253 points, 48 comments
-9. [Two-Photon Mesoscope](https://github.com/benkrasnow/Two_photon_mesoscope) - 22 points, 1 comments
-10. [Linux 7.3 on a stock 4 MB Macintosh Plus](https://github.com/ActionRetro/nugget-linux) - 99 points, 30 comments
+1. [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>](https://chetaslua.github.io/pelican-ride/) - 300 points, 63 comments
+2. [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html) - 285 points, 127 comments
+3. [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) - 852 points, 306 comments
+4. [Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/) - 84 points, 26 comments
+5. [FreeCAD 26.3 released, moving to three releases a year](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3) - 59 points, 14 comments
+6. [NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) - 261 points, 254 comments
+7. [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) - 484 points, 78 comments
+8. [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the) - 102 points, 68 comments
+9. [Open source firmware for MediaTek MT7601U USB WiFi cards](https://github.com/matu6968/open-mt7601u-fw) - 152 points, 41 comments
+10. [I randomly started caring about coconut water](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html) - 402 points, 277 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 296 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 297 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
