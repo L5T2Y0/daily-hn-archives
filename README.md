@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-07 14:35:39 (北京时间)
+> 🕐 最后更新：2026-12-08 18:01:09 (北京时间)
 
-1. [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>](https://chetaslua.github.io/pelican-ride/) - 300 points, 63 comments
-2. [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html) - 285 points, 127 comments
-3. [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) - 852 points, 306 comments
-4. [Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/) - 84 points, 26 comments
-5. [FreeCAD 26.3 released, moving to three releases a year](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3) - 59 points, 14 comments
-6. [NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) - 261 points, 254 comments
-7. [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) - 484 points, 78 comments
-8. [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the) - 102 points, 68 comments
-9. [Open source firmware for MediaTek MT7601U USB WiFi cards](https://github.com/matu6968/open-mt7601u-fw) - 152 points, 41 comments
-10. [I randomly started caring about coconut water](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html) - 402 points, 277 comments
+1. [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617) - 124 points, 4 comments
+2. [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) - 1040 points, 120 comments
+3. [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) - 624 points, 142 comments
+4. [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/) - 256 points, 133 comments
+5. [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973) - 707 points, 607 comments
+6. [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/) - 208 points, 32 comments
+7. [21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/) - 275 points, 88 comments
+8. [Neural Deformable Optimizer: a learned iterative solver for cloth simulation](https://zhoujingyu.com/nedo/) - 119 points, 12 comments
+9. [Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years](https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/) - 49 points, 17 comments
+10. [Ask HN: Is AI "Skill" Irrelevant?](https://news.ycombinator.com/item?id=50796504) - 358 points, 326 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 297 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 298 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
