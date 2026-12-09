@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-08 18:01:09 (北京时间)
+> 🕐 最后更新：2026-12-09 17:58:58 (北京时间)
 
-1. [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617) - 124 points, 4 comments
-2. [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) - 1040 points, 120 comments
-3. [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) - 624 points, 142 comments
-4. [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/) - 256 points, 133 comments
-5. [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973) - 707 points, 607 comments
-6. [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/) - 208 points, 32 comments
-7. [21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/) - 275 points, 88 comments
-8. [Neural Deformable Optimizer: a learned iterative solver for cloth simulation](https://zhoujingyu.com/nedo/) - 119 points, 12 comments
-9. [Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years](https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/) - 49 points, 17 comments
-10. [Ask HN: Is AI "Skill" Irrelevant?](https://news.ycombinator.com/item?id=50796504) - 358 points, 326 comments
+1. [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal) - 313 points, 106 comments
+2. [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) - 1071 points, 506 comments
+3. [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/) - 107 points, 49 comments
+4. [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html) - 54 points, 11 comments
+5. [The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5) - 50 points, 6 comments
+6. [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) - 346 points, 140 comments
+7. [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) - 879 points, 573 comments
+8. [Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256](https://twitter.com/paulmillr/status/2129049156719427881) - 135 points, 25 comments
+9. [Vega](https://www.nianticspatial.com/blog/vega) - 410 points, 95 comments
+10. [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) - 468 points, 159 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 298 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 299 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
