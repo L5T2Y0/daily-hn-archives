@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-09 17:58:58 (北京时间)
+> 🕐 最后更新：2026-12-10 21:18:16 (北京时间)
 
-1. [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal) - 313 points, 106 comments
-2. [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) - 1071 points, 506 comments
-3. [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/) - 107 points, 49 comments
-4. [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html) - 54 points, 11 comments
-5. [The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5) - 50 points, 6 comments
-6. [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) - 346 points, 140 comments
-7. [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) - 879 points, 573 comments
-8. [Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256](https://twitter.com/paulmillr/status/2129049156719427881) - 135 points, 25 comments
-9. [Vega](https://www.nianticspatial.com/blog/vega) - 410 points, 95 comments
-10. [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) - 468 points, 159 comments
+1. [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/) - 414 points, 54 comments
+2. [Danish nonprofit Facebook alternative passed its two-year user goal in two days](https://maccus.fr/en/theta-danish-social-network/) - 259 points, 125 comments
+3. [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) - 34 points, 9 comments
+4. [Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/) - 439 points, 274 comments
+5. [Apple tests locking iPhone apps over missed device payments](https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/) - 96 points, 61 comments
+6. [Programming Vehicles in Games](https://wassimulator.com/blog/programming-vehicles-in-games) - 9 points, 0 comments
+7. [Raspberry Pi 5 sees suspend to RAM support](https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/) - 12 points, 1 comments
+8. [Run iOS 27 as an App on Android](https://github.com/tiann/iDroid) - 358 points, 130 comments
+9. [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) - 1172 points, 454 comments
+10. [Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall](https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/) - 83 points, 25 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 299 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 300 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
