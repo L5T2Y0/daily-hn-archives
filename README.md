@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-10 21:18:16 (北京时间)
+> 🕐 最后更新：2026-12-11 21:54:58 (北京时间)
 
-1. [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/) - 414 points, 54 comments
-2. [Danish nonprofit Facebook alternative passed its two-year user goal in two days](https://maccus.fr/en/theta-danish-social-network/) - 259 points, 125 comments
-3. [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) - 34 points, 9 comments
-4. [Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/) - 439 points, 274 comments
-5. [Apple tests locking iPhone apps over missed device payments](https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/) - 96 points, 61 comments
-6. [Programming Vehicles in Games](https://wassimulator.com/blog/programming-vehicles-in-games) - 9 points, 0 comments
-7. [Raspberry Pi 5 sees suspend to RAM support](https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/) - 12 points, 1 comments
-8. [Run iOS 27 as an App on Android](https://github.com/tiann/iDroid) - 358 points, 130 comments
-9. [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) - 1172 points, 454 comments
-10. [Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall](https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/) - 83 points, 25 comments
+1. [Whoops We All Relied on Microsoft and Got Burned Again](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/) - 133 points, 44 comments
+2. [Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) - 346 points, 154 comments
+3. [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) - 678 points, 131 comments
+4. [DeepSeek weighs $250B IPO, filing by February](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/) - 219 points, 336 comments
+5. [Don McLean, Singer-Songwriter of "American Pie" and "Vincent," Dies at 81](https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/) - 146 points, 70 comments
+6. [Compromising Global Passport, Visa and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/) - 182 points, 53 comments
+7. [Anthropic claims that their internal model can improve itself](https://www.anthropic.com/news/risk-report-updates) - 91 points, 62 comments
+8. [OpenFace – a permanent archive for open-source AI models](https://openface.co/) - 103 points, 26 comments
+9. [QuePaxa: Escaping the Tyranny of Timeouts in Consensus](https://dl.acm.org/doi/10.1145/3600006.3613150) - 14 points, 1 comments
+10. [I'm Back to Daily-Driving a BlackBerry Kind Of](https://www.scd31.com/posts/daily-driving-a-blackberry-again) - 39 points, 15 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 300 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 301 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
