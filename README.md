@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-11 21:54:58 (北京时间)
+> 🕐 最后更新：2026-12-12 21:53:09 (北京时间)
 
-1. [Whoops We All Relied on Microsoft and Got Burned Again](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/) - 133 points, 44 comments
-2. [Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) - 346 points, 154 comments
-3. [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) - 678 points, 131 comments
-4. [DeepSeek weighs $250B IPO, filing by February](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/) - 219 points, 336 comments
-5. [Don McLean, Singer-Songwriter of "American Pie" and "Vincent," Dies at 81](https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/) - 146 points, 70 comments
-6. [Compromising Global Passport, Visa and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/) - 182 points, 53 comments
-7. [Anthropic claims that their internal model can improve itself](https://www.anthropic.com/news/risk-report-updates) - 91 points, 62 comments
-8. [OpenFace – a permanent archive for open-source AI models](https://openface.co/) - 103 points, 26 comments
-9. [QuePaxa: Escaping the Tyranny of Timeouts in Consensus](https://dl.acm.org/doi/10.1145/3600006.3613150) - 14 points, 1 comments
-10. [I'm Back to Daily-Driving a BlackBerry Kind Of](https://www.scd31.com/posts/daily-driving-a-blackberry-again) - 39 points, 15 comments
+1. [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/) - 303 points, 89 comments
+2. [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) - 1550 points, 855 comments
+3. [Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups) - 65 points, 43 comments
+4. [Phosphor3D (rendering 3D in HTML5 like it's 1996)](https://engineersneedart.com/blog/phosphor/phosphor.html) - 16 points, 0 comments
+5. [Show HN: Building a Peer to Peer "Internet"](https://github.com/plainprince/pwb) - 44 points, 21 comments
+6. [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/) - 186 points, 66 comments
+7. [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world) - 373 points, 82 comments
+8. [What the Old Internet Was and Why It Was Better](https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html) - 12 points, 5 comments
+9. [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0) - 338 points, 82 comments
+10. [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/) - 305 points, 72 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 301 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 302 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
