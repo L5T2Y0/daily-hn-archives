@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-12 21:53:09 (北京时间)
+> 🕐 最后更新：2026-12-13 19:57:00 (北京时间)
 
-1. [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/) - 303 points, 89 comments
-2. [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) - 1550 points, 855 comments
-3. [Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups) - 65 points, 43 comments
-4. [Phosphor3D (rendering 3D in HTML5 like it's 1996)](https://engineersneedart.com/blog/phosphor/phosphor.html) - 16 points, 0 comments
-5. [Show HN: Building a Peer to Peer "Internet"](https://github.com/plainprince/pwb) - 44 points, 21 comments
-6. [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/) - 186 points, 66 comments
-7. [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world) - 373 points, 82 comments
-8. [What the Old Internet Was and Why It Was Better](https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html) - 12 points, 5 comments
-9. [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0) - 338 points, 82 comments
-10. [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/) - 305 points, 72 comments
+1. [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798) - 186 points, 360 comments
+2. [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/) - 195 points, 100 comments
+3. [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/) - 559 points, 256 comments
+4. [The extended Riemann hypothesis](https://math.mit.edu/~drew/erh/) - 385 points, 216 comments
+5. [Ace Music V1 Flash: Local open weight text to song](https://github.com/ACE-Music/ACE-Music-V1-Flash) - 29 points, 35 comments
+6. [The CertiRocq Verified Compiler](https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/) - 19 points, 1 comments
+7. [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) - 571 points, 527 comments
+8. [Extracting Smart Home Device Firmware with Electromagnetic Fault Injection](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md) - 111 points, 8 comments
+9. [Installing PWA just became way easier](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/) - 217 points, 85 comments
+10. [RScode: A VSCode Clone in Rust](https://github.com/rokartur/rscode) - 67 points, 32 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 302 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 303 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
