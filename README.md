@@ -46,32 +46,32 @@
 > 每周日自动生成
 
 <!-- WEEKLY_SUMMARY_START -->
-> 🕐 最后更新：2026-12-06 12:38:35 (北京时间)
+> 🕐 最后更新：2026-12-13 18:35:38 (北京时间)
 
-**本周热门 (2026-11-23 至 2026-11-29)**
+**本周热门 (2026-11-30 至 2026-12-06)**
 
-1. [Nvidia Reinstates Jensen Huang as CEO](https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html) - 2519 points, 3438 comments
+1. [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) - 1065 points, 665 comments
+   - 🌐 Web | 🔒 Security | 💻 Programming | 🔬 Science
+2. [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) - 1032 points, 709 comments
    - 🤖 AI | 🌐 Web | 🔒 Security
-2. [Ladybird is now in alpha](https://ladybird.org/posts/alpha/) - 1859 points, 429 comments
-   - 🌐 Web | 🔒 Security
-3. [1Password Security Incident](https://1password.com/blog/update-on-nov-2026-security-incident) - 1336 points, 563 comments
-   - 🌐 Web | 🔒 Security | 🔧 Tools
-4. [Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening](https://scottaaronson.blog/?p=10379) - 1308 points, 1147 comments
-   - 🌐 Web | 🔒 Security | 📱 Mobile
-5. [AI made self-hosting fun again](https://janlukas.blog/posts/ai-self-hosting) - 550 points, 283 comments
+3. [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone) - 932 points, 321 comments
    - 🤖 AI | 🌐 Web | 🔒 Security
-6. [Intel One Mono font (2023)](https://github.com/intel/intel-one-mono) - 502 points, 248 comments
-   - 🌐 Web | 🔒 Security | 📂 Open Source
-7. [Credit card skimming scripts using WebRTC found on popular shopping sites](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer) - 486 points, 255 comments
-   - 🌐 Web | 🔒 Security
-8. [Matrix Multiplication is Θ(n^2.25) [pdf]](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf) - 481 points, 235 comments
-   - 🤖 AI | 🌐 Web | 🔒 Security | 📂 Open Source | 🔬 Science
-9. [The Birds of GTA 6: A Field Guide to Vice City and Leonida's Wildlife](https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife) - 433 points, 215 comments
-   - 🌐 Web | 🔒 Security | 🔧 Tools
-10. [Stalwart is now a drop-in replacement for Microsoft Exchange](https://stalw.art/blog/microsoft-exchange-replacement/) - 428 points, 221 comments
+4. [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) - 847 points, 586 comments
+   - 🤖 AI | 🌐 Web | 💾 Database | 🔒 Security
+5. [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement) - 750 points, 183 comments
+   - 🤖 AI | 🌐 Web | 🔒 Security
+6. [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) - 735 points, 379 comments
+   - 🤖 AI | 🌐 Web | 🔒 Security
+7. [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/) - 727 points, 399 comments
+   - 🌐 Web | ⚙️ DevOps | 🔒 Security | 🔬 Science
+8. [How far behind are open-weight models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) - 711 points, 567 comments
+   - 🤖 AI | 🌐 Web | 🔒 Security
+9. [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) - 682 points, 330 comments
+   - 🤖 AI | 🌐 Web | ⚙️ DevOps | 🔒 Security
+10. [Best Buy Putting 4K UHD Discs Back on Store Shelves](https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/) - 544 points, 392 comments
    - 🌐 Web | 🔒 Security
 
-📁 **[查看完整周报](weekly/week-2026-11-29.md)** | Top 20 热门文章
+📁 **[查看完整周报](weekly/week-2026-12-06.md)** | Top 20 热门文章
 <!-- WEEKLY_SUMMARY_END -->
 
 ---
