@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-13 19:57:00 (北京时间)
+> 🕐 最后更新：2026-12-14 20:45:25 (北京时间)
 
-1. [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798) - 186 points, 360 comments
-2. [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/) - 195 points, 100 comments
-3. [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/) - 559 points, 256 comments
-4. [The extended Riemann hypothesis](https://math.mit.edu/~drew/erh/) - 385 points, 216 comments
-5. [Ace Music V1 Flash: Local open weight text to song](https://github.com/ACE-Music/ACE-Music-V1-Flash) - 29 points, 35 comments
-6. [The CertiRocq Verified Compiler](https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/) - 19 points, 1 comments
-7. [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) - 571 points, 527 comments
-8. [Extracting Smart Home Device Firmware with Electromagnetic Fault Injection](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md) - 111 points, 8 comments
-9. [Installing PWA just became way easier](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/) - 217 points, 85 comments
-10. [RScode: A VSCode Clone in Rust](https://github.com/rokartur/rscode) - 67 points, 32 comments
+1. [GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid/) - 235 points, 22 comments
+2. [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641) - 81 points, 33 comments
+3. [Advent of NT4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html) - 33 points, 5 comments
+4. [I’m leaving Canonical and planning to support open source software in Namibia](https://vurt.org/articles/leaving-canonical/) - 519 points, 131 comments
+5. [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/) - 605 points, 284 comments
+6. [Loading the Dice in SQLite](https://philipotoole.com/loading-the-dice-in-sqlite/) - 38 points, 3 comments
+7. [Soddy's Hexlet](https://www.futilitycloset.com/2026/11/23/soddys-hexlet/) - 23 points, 0 comments
+8. [New Written Message from Helen Keller Found in Montana](https://www.ktvq.com/news/jaw-dropping-message-from-helen-keller-among-findings-at-roundup-library) - 26 points, 1 comments
+9. [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426) - 316 points, 1045 comments
+10. [The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth](https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth) - 388 points, 173 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 303 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 304 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
