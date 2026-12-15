@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-14 20:45:25 (北京时间)
+> 🕐 最后更新：2026-12-16 02:36:41 (北京时间)
 
-1. [GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid/) - 235 points, 22 comments
-2. [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641) - 81 points, 33 comments
-3. [Advent of NT4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html) - 33 points, 5 comments
-4. [I’m leaving Canonical and planning to support open source software in Namibia](https://vurt.org/articles/leaving-canonical/) - 519 points, 131 comments
-5. [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/) - 605 points, 284 comments
-6. [Loading the Dice in SQLite](https://philipotoole.com/loading-the-dice-in-sqlite/) - 38 points, 3 comments
-7. [Soddy's Hexlet](https://www.futilitycloset.com/2026/11/23/soddys-hexlet/) - 23 points, 0 comments
-8. [New Written Message from Helen Keller Found in Montana](https://www.ktvq.com/news/jaw-dropping-message-from-helen-keller-among-findings-at-roundup-library) - 26 points, 1 comments
-9. [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426) - 316 points, 1045 comments
-10. [The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth](https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth) - 388 points, 173 comments
+1. [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) - 788 points, 357 comments
+2. [Fibmalloc, the new fastest general-purpose memory allocator](https://github.com/rfgplk/fibmalloc) - 51 points, 13 comments
+3. [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074) - 264 points, 224 comments
+4. [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/) - 55 points, 11 comments
+5. [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) - 109 points, 14 comments
+6. [ZRuby: A Ruby Implementation in Zig](https://github.com/tenderlove/zruby) - 81 points, 8 comments
+7. [Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect](https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html) - 75 points, 57 comments
+8. [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/) - 414 points, 272 comments
+9. [This Weight Does Not Spark Joy](https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/) - 64 points, 6 comments
+10. [Perplexity: The Browser in the Agent API](https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api) - 59 points, 33 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 304 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 305 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
