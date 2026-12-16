@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-16 02:36:41 (北京时间)
+> 🕐 最后更新：2026-12-16 19:11:01 (北京时间)
 
-1. [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) - 788 points, 357 comments
-2. [Fibmalloc, the new fastest general-purpose memory allocator](https://github.com/rfgplk/fibmalloc) - 51 points, 13 comments
-3. [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074) - 264 points, 224 comments
-4. [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/) - 55 points, 11 comments
-5. [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) - 109 points, 14 comments
-6. [ZRuby: A Ruby Implementation in Zig](https://github.com/tenderlove/zruby) - 81 points, 8 comments
-7. [Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect](https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html) - 75 points, 57 comments
-8. [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/) - 414 points, 272 comments
-9. [This Weight Does Not Spark Joy](https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/) - 64 points, 6 comments
-10. [Perplexity: The Browser in the Agent API](https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api) - 59 points, 33 comments
+1. [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74) - 720 points, 190 comments
+2. [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) - 2232 points, 1108 comments
+3. [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app) - 28 points, 4 comments
+4. [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) - 245 points, 163 comments
+5. [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) - 900 points, 315 comments
+6. [Myths of Maths: The Golden Ratio](https://plus.maths.org/myths-maths-golden-ratio) - 39 points, 8 comments
+7. [Fiat EV for €9990](https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore) - 67 points, 86 comments
+8. [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) - 449 points, 131 comments
+9. [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy) - 373 points, 106 comments
+10. [North Korea behind 83% of global crypto theft in 2026, report says](https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/) - 65 points, 28 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 305 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 306 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
