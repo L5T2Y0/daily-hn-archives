@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-16 19:11:01 (北京时间)
+> 🕐 最后更新：2026-12-17 12:52:14 (北京时间)
 
-1. [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74) - 720 points, 190 comments
-2. [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) - 2232 points, 1108 comments
-3. [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app) - 28 points, 4 comments
-4. [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) - 245 points, 163 comments
-5. [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) - 900 points, 315 comments
-6. [Myths of Maths: The Golden Ratio](https://plus.maths.org/myths-maths-golden-ratio) - 39 points, 8 comments
-7. [Fiat EV for €9990](https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore) - 67 points, 86 comments
-8. [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) - 449 points, 131 comments
-9. [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy) - 373 points, 106 comments
-10. [North Korea behind 83% of global crypto theft in 2026, report says](https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/) - 65 points, 28 comments
+1. [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) - 802 points, 320 comments
+2. [The end of Anna's Archive](https://annas-archive.gl/) - 2649 points, 648 comments
+3. [Own Your Phone](https://www.ownyourphone.org/) - 853 points, 252 comments
+4. [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214) - 220 points, 70 comments
+5. [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x) - 88 points, 11 comments
+6. [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/) - 384 points, 108 comments
+7. [Windscribe Is Leaving Canada](https://windscribe.com/blog/windscribe-is-leaving-canada/) - 188 points, 20 comments
+8. [Pixel Art for an Incompetent Artist](https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/) - 38 points, 12 comments
+9. [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) - 265 points, 104 comments
+10. [Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/) - 195 points, 45 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 306 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 307 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
