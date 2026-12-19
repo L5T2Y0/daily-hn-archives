@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-17 12:52:14 (北京时间)
+> 🕐 最后更新：2026-12-19 12:06:05 (北京时间)
 
-1. [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) - 802 points, 320 comments
-2. [The end of Anna's Archive](https://annas-archive.gl/) - 2649 points, 648 comments
-3. [Own Your Phone](https://www.ownyourphone.org/) - 853 points, 252 comments
-4. [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214) - 220 points, 70 comments
-5. [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x) - 88 points, 11 comments
-6. [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/) - 384 points, 108 comments
-7. [Windscribe Is Leaving Canada](https://windscribe.com/blog/windscribe-is-leaving-canada/) - 188 points, 20 comments
-8. [Pixel Art for an Incompetent Artist](https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/) - 38 points, 12 comments
-9. [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) - 265 points, 104 comments
-10. [Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/) - 195 points, 45 comments
+1. [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) - 344 points, 83 comments
+2. [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) - 953 points, 289 comments
+3. [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) - 386 points, 119 comments
+4. [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html) - 82 points, 50 comments
+5. [Muse Video 2](https://dev.meta.ai/models/muse-video) - 65 points, 42 comments
+6. [Redis confirms GitHub breach: Hijacked accounts hit signing key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key) - 210 points, 80 comments
+7. [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937) - 35 points, 10 comments
+8. [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp) - 237 points, 78 comments
+9. [New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/) - 262 points, 170 comments
+10. [Swarmholler: Search Anna's Archive and other book and paper catalogs offline](https://github.com/emberian/swarmholler) - 243 points, 17 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 307 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 308 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
