@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-19 12:06:05 (北京时间)
+> 🕐 最后更新：2026-12-20 11:52:52 (北京时间)
 
-1. [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) - 344 points, 83 comments
-2. [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) - 953 points, 289 comments
-3. [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) - 386 points, 119 comments
-4. [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html) - 82 points, 50 comments
-5. [Muse Video 2](https://dev.meta.ai/models/muse-video) - 65 points, 42 comments
-6. [Redis confirms GitHub breach: Hijacked accounts hit signing key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key) - 210 points, 80 comments
-7. [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937) - 35 points, 10 comments
-8. [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp) - 237 points, 78 comments
-9. [New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/) - 262 points, 170 comments
-10. [Swarmholler: Search Anna's Archive and other book and paper catalogs offline](https://github.com/emberian/swarmholler) - 243 points, 17 comments
+1. [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) - 542 points, 248 comments
+2. [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/) - 139 points, 24 comments
+3. [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) - 1193 points, 396 comments
+4. [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture) - 101 points, 86 comments
+5. [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash) - 33 points, 13 comments
+6. [The idea was so cool I just had to try it](https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/) - 22 points, 0 comments
+7. [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html) - 256 points, 38 comments
+8. [City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again) - 217 points, 62 comments
+9. [Woman experienced 'hibernation-like' state in winter for more than 30 years](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter) - 232 points, 121 comments
+10. [Notes from atop the A.I. summit](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm) - 189 points, 101 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 308 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 309 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
