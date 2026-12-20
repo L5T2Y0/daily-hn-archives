@@ -46,32 +46,32 @@
 > 每周日自动生成
 
 <!-- WEEKLY_SUMMARY_START -->
-> 🕐 最后更新：2026-12-13 18:35:38 (北京时间)
+> 🕐 最后更新：2026-12-20 10:40:00 (北京时间)
 
-**本周热门 (2026-11-30 至 2026-12-06)**
+**本周热门 (2026-12-07 至 2026-12-13)**
 
-1. [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) - 1065 points, 665 comments
-   - 🌐 Web | 🔒 Security | 💻 Programming | 🔬 Science
-2. [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) - 1032 points, 709 comments
-   - 🤖 AI | 🌐 Web | 🔒 Security
-3. [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone) - 932 points, 321 comments
-   - 🤖 AI | 🌐 Web | 🔒 Security
-4. [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) - 847 points, 586 comments
+1. [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) - 1550 points, 855 comments
    - 🤖 AI | 🌐 Web | 💾 Database | 🔒 Security
-5. [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement) - 750 points, 183 comments
-   - 🤖 AI | 🌐 Web | 🔒 Security
-6. [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) - 735 points, 379 comments
-   - 🤖 AI | 🌐 Web | 🔒 Security
-7. [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/) - 727 points, 399 comments
-   - 🌐 Web | ⚙️ DevOps | 🔒 Security | 🔬 Science
-8. [How far behind are open-weight models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) - 711 points, 567 comments
-   - 🤖 AI | 🌐 Web | 🔒 Security
-9. [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) - 682 points, 330 comments
-   - 🤖 AI | 🌐 Web | ⚙️ DevOps | 🔒 Security
-10. [Best Buy Putting 4K UHD Discs Back on Store Shelves](https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/) - 544 points, 392 comments
+2. [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) - 1172 points, 454 comments
    - 🌐 Web | 🔒 Security
+3. [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) - 1071 points, 506 comments
+   - 🤖 AI | 🌐 Web | 🔒 Security | 💻 Programming | 🔬 Science
+4. [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) - 1040 points, 120 comments
+   - 🌐 Web | 🔒 Security | 🔬 Science
+5. [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) - 879 points, 573 comments
+   - 🤖 AI | 🌐 Web | 🔒 Security | 💻 Programming
+6. [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) - 852 points, 306 comments
+   - 🤖 AI | 🌐 Web | 🔒 Security | 🔬 Science
+7. [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973) - 707 points, 607 comments
+   - 🌐 Web | 🔒 Security
+8. [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) - 678 points, 131 comments
+   - 🤖 AI | 🌐 Web | 🔒 Security | 💻 Programming | 📂 Open Source
+9. [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) - 624 points, 142 comments
+   - 🌐 Web | 🔒 Security | 📂 Open Source
+10. [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) - 571 points, 527 comments
+   - 🤖 AI | 🌐 Web | 🔒 Security | 📂 Open Source | 🔬 Science
 
-📁 **[查看完整周报](weekly/week-2026-12-06.md)** | Top 20 热门文章
+📁 **[查看完整周报](weekly/week-2026-12-13.md)** | Top 20 热门文章
 <!-- WEEKLY_SUMMARY_END -->
 
 ---
