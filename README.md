@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-20 11:52:52 (北京时间)
+> 🕐 最后更新：2026-12-21 12:17:36 (北京时间)
 
-1. [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) - 542 points, 248 comments
-2. [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/) - 139 points, 24 comments
-3. [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) - 1193 points, 396 comments
-4. [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture) - 101 points, 86 comments
-5. [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash) - 33 points, 13 comments
-6. [The idea was so cool I just had to try it](https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/) - 22 points, 0 comments
-7. [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html) - 256 points, 38 comments
-8. [City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again) - 217 points, 62 comments
-9. [Woman experienced 'hibernation-like' state in winter for more than 30 years](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter) - 232 points, 121 comments
-10. [Notes from atop the A.I. summit](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm) - 189 points, 101 comments
+1. [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/) - 574 points, 276 comments
+2. [Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://danclark.org/blog/anthropic-verified-ai-guardrails) - 290 points, 82 comments
+3. [EY study: 58% employees say checking the output of AI agents takes more effort](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned) - 83 points, 36 comments
+4. [Multiple Bangladeshi banks suspend digital services to address cyberattack risks](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661) - 27 points, 13 comments
+5. [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) - 561 points, 170 comments
+6. [Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens) - 97 points, 34 comments
+7. [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html) - 384 points, 49 comments
+8. [Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html) - 196 points, 39 comments
+9. [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627) - 431 points, 995 comments
+10. [Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667) - 286 points, 149 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 309 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 310 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
