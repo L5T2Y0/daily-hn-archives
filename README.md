@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-21 12:17:36 (北京时间)
+> 🕐 最后更新：2026-12-22 13:45:48 (北京时间)
 
-1. [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/) - 574 points, 276 comments
-2. [Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://danclark.org/blog/anthropic-verified-ai-guardrails) - 290 points, 82 comments
-3. [EY study: 58% employees say checking the output of AI agents takes more effort](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned) - 83 points, 36 comments
-4. [Multiple Bangladeshi banks suspend digital services to address cyberattack risks](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661) - 27 points, 13 comments
-5. [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) - 561 points, 170 comments
-6. [Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens) - 97 points, 34 comments
-7. [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html) - 384 points, 49 comments
-8. [Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html) - 196 points, 39 comments
-9. [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627) - 431 points, 995 comments
-10. [Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667) - 286 points, 149 comments
+1. ["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) - 1444 points, 450 comments
+2. [Sitting Congress members have ties to Anthropic](https://kevinnbass.github.io/anthropic-network-money-congress/) - 198 points, 47 comments
+3. [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) - 357 points, 83 comments
+4. [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) - 316 points, 132 comments
+5. [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) - 1092 points, 1236 comments
+6. [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/) - 258 points, 47 comments
+7. [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) - 600 points, 231 comments
+8. [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903) - 159 points, 22 comments
+9. [Pi Roam](https://pi.dev/roam) - 757 points, 216 comments
+10. [Show HN: Free EU stock prices API thanks to EU reg. MiFID II](https://sparcero.com/apis/eu-uk-exchanges/) - 61 points, 7 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 310 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 311 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
