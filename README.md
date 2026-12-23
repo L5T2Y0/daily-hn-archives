@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-22 13:45:48 (北京时间)
+> 🕐 最后更新：2026-12-23 12:59:07 (北京时间)
 
-1. ["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) - 1444 points, 450 comments
-2. [Sitting Congress members have ties to Anthropic](https://kevinnbass.github.io/anthropic-network-money-congress/) - 198 points, 47 comments
-3. [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) - 357 points, 83 comments
-4. [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) - 316 points, 132 comments
-5. [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) - 1092 points, 1236 comments
-6. [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/) - 258 points, 47 comments
-7. [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) - 600 points, 231 comments
-8. [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903) - 159 points, 22 comments
-9. [Pi Roam](https://pi.dev/roam) - 757 points, 216 comments
-10. [Show HN: Free EU stock prices API thanks to EU reg. MiFID II](https://sparcero.com/apis/eu-uk-exchanges/) - 61 points, 7 comments
+1. [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) - 1245 points, 663 comments
+2. [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888) - 633 points, 72 comments
+3. [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) - 1391 points, 274 comments
+4. [OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/) - 410 points, 183 comments
+5. [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) - 282 points, 26 comments
+6. [Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/) - 213 points, 47 comments
+7. [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web) - 371 points, 97 comments
+8. [Clint Eastwood Dead at 96](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html) - 381 points, 96 comments
+9. [Can decoding dog DNA explain how genes influence personality?](https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality) - 11 points, 0 comments
+10. [Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) - 327 points, 138 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 311 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 312 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
