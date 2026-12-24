@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-23 12:59:07 (北京时间)
+> 🕐 最后更新：2026-12-24 13:05:40 (北京时间)
 
-1. [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) - 1245 points, 663 comments
-2. [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888) - 633 points, 72 comments
-3. [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) - 1391 points, 274 comments
-4. [OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/) - 410 points, 183 comments
-5. [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) - 282 points, 26 comments
-6. [Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/) - 213 points, 47 comments
-7. [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web) - 371 points, 97 comments
-8. [Clint Eastwood Dead at 96](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html) - 381 points, 96 comments
-9. [Can decoding dog DNA explain how genes influence personality?](https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality) - 11 points, 0 comments
-10. [Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) - 327 points, 138 comments
+1. [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/) - 222 points, 208 comments
+2. [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) - 535 points, 803 comments
+3. [Shellvetica](https://eieio.games/shellvetica/) - 992 points, 139 comments
+4. [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps) - 55 points, 32 comments
+5. [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/) - 336 points, 184 comments
+6. [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus) - 188 points, 60 comments
+7. [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) - 384 points, 177 comments
+8. [DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth](https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e) - 163 points, 90 comments
+9. [I Stand with ASML](https://lithowar.com/stand-with-asml/) - 157 points, 114 comments
+10. [Paged Out Issue #10 [pdf]](https://pagedout.institute/download/PagedOut_010.pdf) - 178 points, 13 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 312 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 313 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
