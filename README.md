@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-24 13:05:40 (北京时间)
+> 🕐 最后更新：2026-12-25 12:52:40 (北京时间)
 
-1. [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/) - 222 points, 208 comments
-2. [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) - 535 points, 803 comments
-3. [Shellvetica](https://eieio.games/shellvetica/) - 992 points, 139 comments
-4. [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps) - 55 points, 32 comments
-5. [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/) - 336 points, 184 comments
-6. [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus) - 188 points, 60 comments
-7. [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) - 384 points, 177 comments
-8. [DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth](https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e) - 163 points, 90 comments
-9. [I Stand with ASML](https://lithowar.com/stand-with-asml/) - 157 points, 114 comments
-10. [Paged Out Issue #10 [pdf]](https://pagedout.institute/download/PagedOut_010.pdf) - 178 points, 13 comments
+1. [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) - 1242 points, 427 comments
+2. [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/) - 56 points, 7 comments
+3. [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) - 850 points, 120 comments
+4. [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12) - 414 points, 112 comments
+5. [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop) - 206 points, 66 comments
+6. [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB) - 39 points, 25 comments
+7. [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205) - 1064 points, 338 comments
+8. [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) - 452 points, 212 comments
+9. [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) - 733 points, 1047 comments
+10. [The hard problem of consciousness doesn't correlate with anything](https://www.astralcodexten.com/p/the-hard-problem-of-consciousness) - 214 points, 388 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 313 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 314 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
