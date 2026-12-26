@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-25 12:52:40 (北京时间)
+> 🕐 最后更新：2026-12-26 12:50:14 (北京时间)
 
-1. [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) - 1242 points, 427 comments
-2. [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/) - 56 points, 7 comments
-3. [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) - 850 points, 120 comments
-4. [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12) - 414 points, 112 comments
-5. [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop) - 206 points, 66 comments
-6. [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB) - 39 points, 25 comments
-7. [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205) - 1064 points, 338 comments
-8. [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) - 452 points, 212 comments
-9. [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) - 733 points, 1047 comments
-10. [The hard problem of consciousness doesn't correlate with anything](https://www.astralcodexten.com/p/the-hard-problem-of-consciousness) - 214 points, 388 comments
+1. [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/) - 866 points, 289 comments
+2. [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147) - 260 points, 456 comments
+3. [Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/) - 30 points, 24 comments
+4. [Inference Cooperative](https://docs.inference.coop/) - 320 points, 113 comments
+5. [Astronauts conduct Christmas Eve spacewalk to repair ISS](https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/) - 147 points, 13 comments
+6. [150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone) - 71 points, 21 comments
+7. [I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/) - 120 points, 72 comments
+8. [In-browser STM32 bare metal Arduino-like IDE](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/) - 20 points, 1 comments
+9. [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms) - 142 points, 89 comments
+10. [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox) - 144 points, 75 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 314 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 315 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
