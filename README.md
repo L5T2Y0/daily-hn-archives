@@ -46,32 +46,32 @@
 > 每周日自动生成
 
 <!-- WEEKLY_SUMMARY_START -->
-> 🕐 最后更新：2026-12-20 10:40:00 (北京时间)
+> 🕐 最后更新：2026-12-27 11:10:30 (北京时间)
 
-**本周热门 (2026-12-07 至 2026-12-13)**
+**本周热门 (2026-12-14 至 2026-12-20)**
 
-1. [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) - 1550 points, 855 comments
-   - 🤖 AI | 🌐 Web | 💾 Database | 🔒 Security
-2. [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) - 1172 points, 454 comments
+1. [The end of Anna's Archive](https://annas-archive.gl/) - 2649 points, 648 comments
    - 🌐 Web | 🔒 Security
-3. [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) - 1071 points, 506 comments
-   - 🤖 AI | 🌐 Web | 🔒 Security | 💻 Programming | 🔬 Science
-4. [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) - 1040 points, 120 comments
-   - 🌐 Web | 🔒 Security | 🔬 Science
-5. [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) - 879 points, 573 comments
-   - 🤖 AI | 🌐 Web | 🔒 Security | 💻 Programming
-6. [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) - 852 points, 306 comments
-   - 🤖 AI | 🌐 Web | 🔒 Security | 🔬 Science
-7. [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973) - 707 points, 607 comments
-   - 🌐 Web | 🔒 Security
-8. [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) - 678 points, 131 comments
-   - 🤖 AI | 🌐 Web | 🔒 Security | 💻 Programming | 📂 Open Source
-9. [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) - 624 points, 142 comments
+2. [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) - 2232 points, 1108 comments
+   - 🌐 Web | 🔒 Security | 📱 Mobile | 📂 Open Source | 🔬 Science
+3. [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) - 1193 points, 396 comments
+   - 🌐 Web | 🔒 Security | 💻 Programming | 🔬 Science
+4. [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) - 953 points, 289 comments
    - 🌐 Web | 🔒 Security | 📂 Open Source
-10. [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) - 571 points, 527 comments
-   - 🤖 AI | 🌐 Web | 🔒 Security | 📂 Open Source | 🔬 Science
+5. [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) - 900 points, 315 comments
+   - 🤖 AI | 🌐 Web | 🔒 Security
+6. [Own Your Phone](https://www.ownyourphone.org/) - 853 points, 252 comments
+   - 🌐 Web | 🔒 Security
+7. [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) - 802 points, 320 comments
+   - 🌐 Web | 🔒 Security
+8. [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74) - 720 points, 190 comments
+   - 🌐 Web | 🔒 Security | 🔧 Tools
+9. [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/) - 605 points, 284 comments
+   - 🌐 Web | 🔒 Security
+10. [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) - 542 points, 248 comments
+   - 🤖 AI | 🌐 Web | 🔒 Security
 
-📁 **[查看完整周报](weekly/week-2026-12-13.md)** | Top 20 热门文章
+📁 **[查看完整周报](weekly/week-2026-12-20.md)** | Top 20 热门文章
 <!-- WEEKLY_SUMMARY_END -->
 
 ---
