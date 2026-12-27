@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-26 12:50:14 (北京时间)
+> 🕐 最后更新：2026-12-27 12:38:03 (北京时间)
 
-1. [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/) - 866 points, 289 comments
-2. [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147) - 260 points, 456 comments
-3. [Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/) - 30 points, 24 comments
-4. [Inference Cooperative](https://docs.inference.coop/) - 320 points, 113 comments
-5. [Astronauts conduct Christmas Eve spacewalk to repair ISS](https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/) - 147 points, 13 comments
-6. [150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone) - 71 points, 21 comments
-7. [I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/) - 120 points, 72 comments
-8. [In-browser STM32 bare metal Arduino-like IDE](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/) - 20 points, 1 comments
-9. [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms) - 142 points, 89 comments
-10. [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox) - 144 points, 75 comments
+1. [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) - 872 points, 364 comments
+2. [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/) - 82 points, 5 comments
+3. [Offline 2026 IRS Schedule C bank CSV categorizer](https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer) - 26 points, 4 comments
+4. [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881) - 1477 points, 1057 comments
+5. [UK Pirate Radio – Archive of British pirate radio stations](https://ukpirateradio.co.uk/) - 154 points, 42 comments
+6. [I Used to Place Every Brick](https://zacksiri.dev/posts/i-used-to-place-every-brick/) - 19 points, 4 comments
+7. [Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b) - 139 points, 32 comments
+8. [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial) - 279 points, 68 comments
+9. [Show HN: An ESP32 Car Gauge](https://github.com/zhengnanli/round-gauge) - 25 points, 8 comments
+10. [The Art of the Holzhausen](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html) - 43 points, 10 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 315 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 316 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
