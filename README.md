@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-27 12:38:03 (北京时间)
+> 🕐 最后更新：2026-12-28 13:00:09 (北京时间)
 
-1. [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) - 872 points, 364 comments
-2. [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/) - 82 points, 5 comments
-3. [Offline 2026 IRS Schedule C bank CSV categorizer](https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer) - 26 points, 4 comments
-4. [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881) - 1477 points, 1057 comments
-5. [UK Pirate Radio – Archive of British pirate radio stations](https://ukpirateradio.co.uk/) - 154 points, 42 comments
-6. [I Used to Place Every Brick](https://zacksiri.dev/posts/i-used-to-place-every-brick/) - 19 points, 4 comments
-7. [Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b) - 139 points, 32 comments
-8. [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial) - 279 points, 68 comments
-9. [Show HN: An ESP32 Car Gauge](https://github.com/zhengnanli/round-gauge) - 25 points, 8 comments
-10. [The Art of the Holzhausen](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html) - 43 points, 10 comments
+1. [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/) - 290 points, 137 comments
+2. [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/) - 75 points, 9 comments
+3. [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) - 1248 points, 563 comments
+4. [Ansible Galaxy down over 24 hours, no ETA for recovery](https://status.ansible.community) - 106 points, 42 comments
+5. [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) - 524 points, 145 comments
+6. [Ask HN: What are you building in your Christmas holidays?](https://news.ycombinator.com/item?id=51080177) - 43 points, 88 comments
+7. [AI in 2050: Three obsessions and a utopia](https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/) - 75 points, 44 comments
+8. [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/) - 521 points, 92 comments
+9. [Researchers use RH lean formalization to leap frog Qwens's math abilities](https://arxiv.org/abs/2612.32252) - 51 points, 25 comments
+10. [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident) - 10 points, 1 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 316 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 317 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
