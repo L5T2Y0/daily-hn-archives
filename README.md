@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-28 13:00:09 (北京时间)
+> 🕐 最后更新：2026-12-29 14:07:43 (北京时间)
 
-1. [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/) - 290 points, 137 comments
-2. [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/) - 75 points, 9 comments
-3. [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) - 1248 points, 563 comments
-4. [Ansible Galaxy down over 24 hours, no ETA for recovery](https://status.ansible.community) - 106 points, 42 comments
-5. [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) - 524 points, 145 comments
-6. [Ask HN: What are you building in your Christmas holidays?](https://news.ycombinator.com/item?id=51080177) - 43 points, 88 comments
-7. [AI in 2050: Three obsessions and a utopia](https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/) - 75 points, 44 comments
-8. [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/) - 521 points, 92 comments
-9. [Researchers use RH lean formalization to leap frog Qwens's math abilities](https://arxiv.org/abs/2612.32252) - 51 points, 25 comments
-10. [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident) - 10 points, 1 comments
+1. [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) - 304 points, 211 comments
+2. [rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123) - 25 points, 3 comments
+3. [NetBSD: The operating system that refuses to retire](https://yespress.io/netbsd) - 38 points, 13 comments
+4. [Humane](https://www.yanirnulman.com/humane) - 136 points, 59 comments
+5. [Claymation with Three.js](https://github.com/fournarin/claymation) - 754 points, 132 comments
+6. [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) - 438 points, 228 comments
+7. [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/) - 387 points, 119 comments
+8. [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise) - 521 points, 136 comments
+9. [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm) - 176 points, 34 comments
+10. [OpenRouter for Uncensored Models](https://openuncensored.com) - 93 points, 51 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 317 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 318 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
