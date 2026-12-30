@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-29 14:07:43 (北京时间)
+> 🕐 最后更新：2026-12-30 13:13:08 (北京时间)
 
-1. [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) - 304 points, 211 comments
-2. [rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123) - 25 points, 3 comments
-3. [NetBSD: The operating system that refuses to retire](https://yespress.io/netbsd) - 38 points, 13 comments
-4. [Humane](https://www.yanirnulman.com/humane) - 136 points, 59 comments
-5. [Claymation with Three.js](https://github.com/fournarin/claymation) - 754 points, 132 comments
-6. [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) - 438 points, 228 comments
-7. [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/) - 387 points, 119 comments
-8. [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise) - 521 points, 136 comments
-9. [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm) - 176 points, 34 comments
-10. [OpenRouter for Uncensored Models](https://openuncensored.com) - 93 points, 51 comments
+1. [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) - 909 points, 375 comments
+2. [I Can't Afford to Quit Facebook](https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/) - 37 points, 24 comments
+3. [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767) - 423 points, 320 comments
+4. [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) - 1595 points, 803 comments
+5. [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) - 203 points, 16 comments
+6. [Japan engineer behind QR code drew inspiration from Go board games with father](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c) - 241 points, 30 comments
+7. [Europe's Electricity, Live](https://380kv.eu/) - 636 points, 261 comments
+8. [France's National Assembly website defaced](https://www.assemblee-nationale.fr/) - 21 points, 6 comments
+9. [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers) - 178 points, 90 comments
+10. [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/) - 414 points, 286 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 318 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 319 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
