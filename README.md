@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-30 13:13:08 (北京时间)
+> 🕐 最后更新：2026-12-31 13:16:15 (北京时间)
 
-1. [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) - 909 points, 375 comments
-2. [I Can't Afford to Quit Facebook](https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/) - 37 points, 24 comments
-3. [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767) - 423 points, 320 comments
-4. [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) - 1595 points, 803 comments
-5. [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) - 203 points, 16 comments
-6. [Japan engineer behind QR code drew inspiration from Go board games with father](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c) - 241 points, 30 comments
-7. [Europe's Electricity, Live](https://380kv.eu/) - 636 points, 261 comments
-8. [France's National Assembly website defaced](https://www.assemblee-nationale.fr/) - 21 points, 6 comments
-9. [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers) - 178 points, 90 comments
-10. [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/) - 414 points, 286 comments
+1. [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) - 448 points, 290 comments
+2. [Request Your Claude Data](https://declauding.org/) - 30 points, 0 comments
+3. [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) - 1026 points, 477 comments
+4. [Computer, Please](https://computerplease.dev/) - 101 points, 36 comments
+5. [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) - 878 points, 189 comments
+6. [Vegetables are now half as nutritious than 60 years ago](https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html) - 277 points, 123 comments
+7. [Anthropic replaced the spyware Umber Finch with another: Glistening Summit](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/) - 289 points, 76 comments
+8. [We live in a poorly written sci-fi movie](https://galshaya.com/sci-fi) - 13 points, 1 comments
+9. [Down the USB-C rabbit hole](https://chuck.is/usb-c/) - 371 points, 225 comments
+10. [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) - 469 points, 145 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 319 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 320 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
