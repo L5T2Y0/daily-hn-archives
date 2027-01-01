@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2026-12-31 13:16:15 (北京时间)
+> 🕐 最后更新：2027-01-01 13:39:48 (北京时间)
 
-1. [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) - 448 points, 290 comments
-2. [Request Your Claude Data](https://declauding.org/) - 30 points, 0 comments
-3. [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) - 1026 points, 477 comments
-4. [Computer, Please](https://computerplease.dev/) - 101 points, 36 comments
-5. [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) - 878 points, 189 comments
-6. [Vegetables are now half as nutritious than 60 years ago](https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html) - 277 points, 123 comments
-7. [Anthropic replaced the spyware Umber Finch with another: Glistening Summit](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/) - 289 points, 76 comments
-8. [We live in a poorly written sci-fi movie](https://galshaya.com/sci-fi) - 13 points, 1 comments
-9. [Down the USB-C rabbit hole](https://chuck.is/usb-c/) - 371 points, 225 comments
-10. [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) - 469 points, 145 comments
+1. [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) - 725 points, 178 comments
+2. [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/) - 121 points, 8 comments
+3. [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/) - 21 points, 2 comments
+4. [Brain scans show children with ADHD fall into 2 opposite neurological profiles](https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles) - 37 points, 9 comments
+5. [Squid reveal a different evolutionary route to complex nervous systems](https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/) - 31 points, 0 comments
+6. [Bliss lies on the other side of boredom](https://www.henrikkarlsson.xyz/p/boredom) - 30 points, 1 comments
+7. [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) - 784 points, 598 comments
+8. [TinyGo on a Macintosh Plus](https://dave.cheney.net/tinygo-m68k/) - 11 points, 0 comments
+9. [Optimus Gen 3 plays soccer [video]](https://www.youtube.com/watch?v=QdqXwaX1sqg) - 54 points, 34 comments
+10. [Open Problems in History](https://historyproblems.com/about) - 128 points, 40 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 320 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 321 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
