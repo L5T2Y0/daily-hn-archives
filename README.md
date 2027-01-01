@@ -81,32 +81,32 @@
 > 每月1号自动生成
 
 <!-- MONTHLY_SUMMARY_START -->
-> 🕐 最后更新：2026-12-01 22:04:08 (北京时间)
+> 🕐 最后更新：2027-01-01 13:13:39 (北京时间)
 
-**2026年11月精选**
+**2026年12月精选**
 
-1. [Jensen Huang resigns](https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f) - 3198 points, 2969 comments
-   - 🌐 Web | 🔒 Security | ⚡ Performance
-2. [Nvidia Reinstates Jensen Huang as CEO](https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html) - 2519 points, 3438 comments
+1. [The end of Anna's Archive](https://annas-archive.gl/) - 2649 points, 648 comments
+   - 🌐 Web | 🔒 Security
+2. [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) - 2232 points, 1108 comments
+   - 🌐 Web | 🔒 Security | 📱 Mobile | 📂 Open Source | 🔬 Science
+3. [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) - 1595 points, 803 comments
+   - 🤖 AI | 🌐 Web | 🔒 Security | 💻 Programming
+4. [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) - 1550 points, 855 comments
+   - 🤖 AI | 🌐 Web | 💾 Database | 🔒 Security
+5. [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881) - 1477 points, 1057 comments
+   - 🌐 Web | 🔒 Security
+6. ["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) - 1444 points, 450 comments
    - 🤖 AI | 🌐 Web | 🔒 Security
-3. [Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]](https://alpo.ge/remark.pdf) - 2490 points, 1716 comments
+7. [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) - 1391 points, 274 comments
    - 🤖 AI | 🌐 Web | 🔒 Security
-4. [sshole](https://sshhole.com) - 2480 points, 610 comments
+8. [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) - 1248 points, 563 comments
    - 🌐 Web | 🔒 Security
-5. [HackerTube: YouTube built from videos recommended by HN](https://karpathy.bearblog.dev/hacker-tube/) - 2390 points, 548 comments
-   - 🌐 Web | 🔒 Security | 🔧 Tools
-6. [Astra can read and write weights to improve Qwen](https://rikiyat.github.io/blog/weight-space-programming/) - 2264 points, 725 comments
-   - 🌐 Web | 🔒 Security | 💻 Programming | 📂 Open Source
-7. [Ladybird is now in alpha](https://ladybird.org/posts/alpha/) - 1859 points, 429 comments
+9. [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) - 1245 points, 663 comments
    - 🌐 Web | 🔒 Security
-8. [Hurried Announcement: Alessandro Masullo GRH](https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/) - 1808 points, 829 comments
-   - 🌐 Web | 🔒 Security
-9. [FAA issues national ground stop – lifted 4.5 hours later](https://www.nbcnews.com/news/us-news/faa-orders-nationwide-ground-stop-departing-flights-reasons-safety-rcna609247) - 1437 points, 1117 comments
-   - 🌐 Web | 🔒 Security | 🔧 Tools
-10. [1Password Security Incident](https://1password.com/blog/update-on-nov-2026-security-incident) - 1336 points, 563 comments
-   - 🌐 Web | 🔒 Security | 🔧 Tools
+10. [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) - 1242 points, 427 comments
+   - 🤖 AI | 🌐 Web | 🔒 Security
 
-📁 **[查看完整月报](monthly/month-2026-11.md)** | Top 50 热门文章
+📁 **[查看完整月报](monthly/month-2026-12.md)** | Top 50 热门文章
 <!-- MONTHLY_SUMMARY_END -->
 
 ---
