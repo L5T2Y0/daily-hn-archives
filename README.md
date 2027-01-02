@@ -22,20 +22,20 @@
 > 最后更新：程序自动生成
 
 <!-- DAILY_ARTICLES_START -->
-> 🕐 最后更新：2027-01-01 13:39:48 (北京时间)
+> 🕐 最后更新：2027-01-02 13:02:55 (北京时间)
 
-1. [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) - 725 points, 178 comments
-2. [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/) - 121 points, 8 comments
-3. [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/) - 21 points, 2 comments
-4. [Brain scans show children with ADHD fall into 2 opposite neurological profiles](https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles) - 37 points, 9 comments
-5. [Squid reveal a different evolutionary route to complex nervous systems](https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/) - 31 points, 0 comments
-6. [Bliss lies on the other side of boredom](https://www.henrikkarlsson.xyz/p/boredom) - 30 points, 1 comments
-7. [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) - 784 points, 598 comments
-8. [TinyGo on a Macintosh Plus](https://dave.cheney.net/tinygo-m68k/) - 11 points, 0 comments
-9. [Optimus Gen 3 plays soccer [video]](https://www.youtube.com/watch?v=QdqXwaX1sqg) - 54 points, 34 comments
-10. [Open Problems in History](https://historyproblems.com/about) - 128 points, 40 comments
+1. [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html) - 207 points, 35 comments
+2. [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014) - 411 points, 366 comments
+3. [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/) - 119 points, 47 comments
+4. [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/) - 743 points, 243 comments
+5. [StarCraft Ghost Full Game Restored (Mostly)](https://ghost.hack.build) - 11 points, 2 comments
+6. [Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer](https://ooopsie.dev/) - 197 points, 99 comments
+7. [Vim flaw allows Linux, macOS command execution when opening files](https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh) - 175 points, 45 comments
+8. [The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader](https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/) - 190 points, 62 comments
+9. [What if the bottleneck is software demand, not supply?](https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/) - 533 points, 481 comments
+10. [Detecting speech without AI in just 18 KiB of C](https://arxiv.org/abs/2612.49265) - 181 points, 31 comments
 
-📁 **[查看所有历史归档](archives/)** | 共 321 个归档文件
+📁 **[查看所有历史归档](archives/)** | 共 322 个归档文件
 
 <!-- DAILY_ARTICLES_END -->
 
